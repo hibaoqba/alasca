@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jre">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-2/BCM4Java-02102025.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-1/commons-math3-3.6.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-1/javassist.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-1/jing.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/CommonSunCalculations-07102025.jar"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/hem_base"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/etape2_3"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-2/NeoSim4Java-09102025.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-3/BCM4Java-02122025.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-3/BCM4Java-CyPhy-02122025.jar"/>
+	<classpathentry kind="lib" path="C:/Users/lenovo/Desktop/s3/ALASCA/ALASCA-etape-3/NeoSim4Java-02122025.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
